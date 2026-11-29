@@ -4,7 +4,7 @@
 
 ## Bluesky thread
 
-[link]()
+[link](https://bsky.app/profile/orthogonal-lab.bsky.social/post/3n3hu5bl74k2d)
 
 ## Feature Videos
 
