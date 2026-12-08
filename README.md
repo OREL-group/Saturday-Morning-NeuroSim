@@ -197,4 +197,4 @@ October: [3](https://github.com/OREL-group/Saturday-Morning-NeuroSim/blob/main/O
 
 November: 7, [14](https://github.com/OREL-group/Saturday-Morning-NeuroSim/blob/main/November-14-2026/meeting-notes.md), 21, [28](https://github.com/OREL-group/Saturday-Morning-NeuroSim/blob/main/November-28-2026/meeting-notes.md)
 
-December: 5, [12](), [19](), 26
+December: [5](https://github.com/OREL-group/Saturday-Morning-NeuroSim/blob/main/December-5-2026/meeting-notes.md), 12, [19](), 26
